@@ -1,13 +1,13 @@
 {
   "category": "queue",
-  "generated_at": "2026-11-30T21:57:37.607032+00:00",
+  "generated_at": "2026-12-02T06:32:14.399627+00:00",
   "scope_note": "대기/예약 레이더 quality report is generated from repo-local category data_quality metadata and recent stored articles. Operational backlog sources remain separate until dedicated source-level fields are collected.",
   "summary": {
     "total_sources": 41,
     "enabled_sources": 28,
     "tracked_sources": 12,
-    "fresh_sources": 11,
-    "stale_sources": 1,
+    "fresh_sources": 12,
+    "stale_sources": 0,
     "missing_sources": 0,
     "missing_event_sources": 0,
     "unknown_event_date_sources": 0,
@@ -20,10 +20,10 @@
     "weather_context_events": 0,
     "queue_signal_event_count": 12,
     "wait_time_observation_count": 12,
-    "open_attraction_count": 8,
-    "closed_attraction_count": 4,
-    "zero_wait_count": 6,
-    "high_wait_review_count": 1,
+    "open_attraction_count": 2,
+    "closed_attraction_count": 10,
+    "zero_wait_count": 12,
+    "high_wait_review_count": 0,
     "target_canonical_key_present_count": 12,
     "attraction_canonical_key_present_count": 0,
     "reservation_canonical_key_present_count": 0,
@@ -31,10 +31,10 @@
     "weather_context_present_count": 0,
     "missing_canonical_key_count": 0,
     "event_required_field_gap_count": 0,
-    "tracked_source_gap_count": 1,
+    "tracked_source_gap_count": 0,
     "missing_event_model_count": 3,
     "source_backlog_candidate_count": 4,
-    "daily_review_item_count": 9
+    "daily_review_item_count": 7
   },
   "sources": [
     {
@@ -54,9 +54,9 @@
       "status": "fresh",
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-11-30T21:55:27+00:00",
+      "latest_event_at": "2026-12-02T06:30:22+00:00",
       "age_days": 0.0,
-      "latest_title": "Jingle Cruise - 60 minutes wait (Disney Magic Kingdom)",
+      "latest_title": "Jingle Cruise - Closed (Disney Magic Kingdom)",
       "latest_url": "https://queue-times.com/en-US/parks/6/queue_times",
       "latest_required_field_proxy": {
         "facility_id": true,
@@ -85,9 +85,9 @@
       "status": "fresh",
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-11-30T21:55:14+00:00",
+      "latest_event_at": "2026-12-02T06:30:22+00:00",
       "age_days": 0.0,
-      "latest_title": "Living with the Land – Glimmering Greenhouses - 20 minutes wait (Epcot)",
+      "latest_title": "Living with the Land – Glimmering Greenhouses - Closed (Epcot)",
       "latest_url": "https://queue-times.com/en-US/parks/5/queue_times",
       "latest_required_field_proxy": {
         "facility_id": true,
@@ -116,9 +116,9 @@
       "status": "fresh",
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-11-30T21:55:27+00:00",
+      "latest_event_at": "2026-12-02T06:30:35+00:00",
       "age_days": 0.0,
-      "latest_title": "Once Upon a Studio Theater - No wait (Disney Hollywood Studios)",
+      "latest_title": "Once Upon a Studio Theater - Closed (Disney Hollywood Studios)",
       "latest_url": "https://queue-times.com/en-US/parks/7/queue_times",
       "latest_required_field_proxy": {
         "facility_id": true,
@@ -147,7 +147,7 @@
       "status": "fresh",
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-11-30T21:55:27+00:00",
+      "latest_event_at": "2026-12-02T06:30:35+00:00",
       "age_days": 0.0,
       "latest_title": "Wilderness Explorers - Closed (Animal Kingdom)",
       "latest_url": "https://queue-times.com/en-US/parks/8/queue_times",
@@ -178,9 +178,9 @@
       "status": "fresh",
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-11-30T21:55:38+00:00",
+      "latest_event_at": "2026-12-02T06:30:36+00:00",
       "age_days": 0.0,
-      "latest_title": "Disneyland Monorail - 15 minutes wait (Disneyland)",
+      "latest_title": "Disneyland Monorail - Closed (Disneyland)",
       "latest_url": "https://queue-times.com/en-US/parks/16/queue_times",
       "latest_required_field_proxy": {
         "facility_id": true,
@@ -209,9 +209,9 @@
       "status": "fresh",
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-11-30T21:55:40+00:00",
+      "latest_event_at": "2026-12-02T06:30:47+00:00",
       "age_days": 0.0,
-      "latest_title": "Mater's Jingle Jamboree - 25 minutes wait (Disney California Adventure)",
+      "latest_title": "Mater's Jingle Jamboree - Closed (Disney California Adventure)",
       "latest_url": "https://queue-times.com/en-US/parks/17/queue_times",
       "latest_required_field_proxy": {
         "facility_id": true,
@@ -240,9 +240,9 @@
       "status": "fresh",
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-11-30T21:56:28+00:00",
+      "latest_event_at": "2026-12-02T06:31:25+00:00",
       "age_days": 0.0,
-      "latest_title": "The Simpsons Ride™ - 15 minutes wait (Universal Studios Orlando)",
+      "latest_title": "The Simpsons Ride™ - Closed (Universal Studios Orlando)",
       "latest_url": "https://queue-times.com/en-US/parks/65/queue_times",
       "latest_required_field_proxy": {
         "facility_id": true,
@@ -268,11 +268,11 @@
       "required_before_enable": [],
       "event_model": "wait_time_snapshot",
       "freshness_sla_days": 0.041666666666666664,
-      "status": "stale",
+      "status": "fresh",
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-11-30T01:11:13+00:00",
-      "age_days": 0.87,
+      "latest_event_at": "2026-12-02T06:26:16+00:00",
+      "age_days": 0.0,
       "latest_title": "The Amazing Adventures of Spider-Man® Single Rider - No wait (Islands of Adventure)",
       "latest_url": "https://queue-times.com/en-US/parks/64/queue_times",
       "latest_required_field_proxy": {
@@ -302,9 +302,9 @@
       "status": "fresh",
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-11-30T21:51:43+00:00",
+      "latest_event_at": "2026-12-02T06:26:30+00:00",
       "age_days": 0.0,
-      "latest_title": "Studio Tour - 5 minutes wait (Universal Studios Hollywood)",
+      "latest_title": "Studio Tour - Closed (Universal Studios Hollywood)",
       "latest_url": "https://queue-times.com/en-US/parks/66/queue_times",
       "latest_required_field_proxy": {
         "facility_id": true,
@@ -333,7 +333,7 @@
       "status": "fresh",
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-11-30T21:56:42+00:00",
+      "latest_event_at": "2026-12-02T06:31:38+00:00",
       "age_days": 0.0,
       "latest_title": "Holly Jolly™ Express - Closed (Busch Gardens Tampa)",
       "latest_url": "https://queue-times.com/en-US/parks/24/queue_times",
@@ -364,9 +364,9 @@
       "status": "fresh",
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-11-30T21:55:40+00:00",
+      "latest_event_at": "2026-12-02T06:30:37+00:00",
       "age_days": 0.0,
-      "latest_title": "Infinity Falls® - Closed (SeaWorld Orlando)",
+      "latest_title": "Infinity Falls® - No wait (SeaWorld Orlando)",
       "latest_url": "https://queue-times.com/en-US/parks/21/queue_times",
       "latest_required_field_proxy": {
         "facility_id": true,
@@ -395,7 +395,7 @@
       "status": "fresh",
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-11-30T21:55:40+00:00",
+      "latest_event_at": "2026-12-02T06:30:25+00:00",
       "age_days": 0.0,
       "latest_title": "City Under Siege - Closed (Six Flags Magic Mountain)",
       "latest_url": "https://queue-times.com/en-US/parks/32/queue_times",
@@ -424,7 +424,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 27,
+      "article_count": 26,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -476,7 +476,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 48,
+      "article_count": 49,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -528,7 +528,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 108,
+      "article_count": 105,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -554,7 +554,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 56,
+      "article_count": 54,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -1176,7 +1176,7 @@
       "title": "Holly Jolly™ Express - Closed (Busch Gardens Tampa)",
       "url": "https://queue-times.com/en-US/parks/24/queue_times",
       "source_url": "https://queue-times.com/en-US/parks/24/queue_times",
-      "event_at": "2026-11-30T21:56:42+00:00",
+      "event_at": "2026-12-02T06:31:38+00:00",
       "matched_entities": {
         "WaitTime": [
           "wait time",
@@ -1225,7 +1225,7 @@
       "metric_value": null,
       "canonical_key": "queue_target:24:ride:holly-jolly-express",
       "canonical_key_status": "name_proxy",
-      "event_key": "wait_time_snapshot:2fdb80bc426a:20261130T215642Z",
+      "event_key": "wait_time_snapshot:2fdb80bc426a:20261202T063138Z",
       "queue_target_key": "queue_target:24:ride:holly-jolly-express",
       "required_field_proxy": {
         "facility_id": true,
@@ -1243,16 +1243,15 @@
       "collection_tier": "C1_rss",
       "producer_role": "",
       "event_model": "wait_time_snapshot",
-      "title": "The Simpsons Ride™ - 15 minutes wait (Universal Studios Orlando)",
+      "title": "The Simpsons Ride™ - Closed (Universal Studios Orlando)",
       "url": "https://queue-times.com/en-US/parks/65/queue_times",
       "source_url": "https://queue-times.com/en-US/parks/65/queue_times",
-      "event_at": "2026-11-30T21:56:28+00:00",
+      "event_at": "2026-12-02T06:31:25+00:00",
       "matched_entities": {
         "WaitTime": [
           "wait time",
           "wait",
           "queue",
-          "minutes wait",
           "current wait"
         ],
         "Attraction": [
@@ -1260,7 +1259,7 @@
           "ride"
         ],
         "Status": [
-          "open",
+          "closed",
           "status"
         ],
         "Location": [
@@ -1290,8 +1289,8 @@
       "attraction_name": "The Simpsons Ride™",
       "service_id": "",
       "timezone": "",
-      "wait_minutes": 15,
-      "availability_status": "Open",
+      "wait_minutes": 0,
+      "availability_status": "Closed",
       "ticket_type": "",
       "price": null,
       "currency": "",
@@ -1299,7 +1298,7 @@
       "metric_value": null,
       "canonical_key": "queue_target:65:ride:the-simpsons-ride",
       "canonical_key_status": "name_proxy",
-      "event_key": "wait_time_snapshot:3cc49e1960fc:20261130T215628Z",
+      "event_key": "wait_time_snapshot:3cc49e1960fc:20261202T063125Z",
       "queue_target_key": "queue_target:65:ride:the-simpsons-ride",
       "required_field_proxy": {
         "facility_id": true,
@@ -1317,23 +1316,22 @@
       "collection_tier": "C1_rss",
       "producer_role": "",
       "event_model": "wait_time_snapshot",
-      "title": "Mater's Jingle Jamboree - 25 minutes wait (Disney California Adventure)",
+      "title": "Mater's Jingle Jamboree - Closed (Disney California Adventure)",
       "url": "https://queue-times.com/en-US/parks/17/queue_times",
       "source_url": "https://queue-times.com/en-US/parks/17/queue_times",
-      "event_at": "2026-11-30T21:55:40+00:00",
+      "event_at": "2026-12-02T06:30:47+00:00",
       "matched_entities": {
         "WaitTime": [
           "wait time",
           "wait",
           "queue",
-          "minutes wait",
           "current wait"
         ],
         "Attraction": [
           "attraction"
         ],
         "Status": [
-          "open",
+          "closed",
           "status"
         ],
         "Location": [
@@ -1362,8 +1360,8 @@
       "attraction_name": "Mater's Jingle Jamboree",
       "service_id": "",
       "timezone": "",
-      "wait_minutes": 25,
-      "availability_status": "Open",
+      "wait_minutes": 0,
+      "availability_status": "Closed",
       "ticket_type": "",
       "price": null,
       "currency": "",
@@ -1371,7 +1369,7 @@
       "metric_value": null,
       "canonical_key": "queue_target:17:ride:mater-s-jingle-jamboree",
       "canonical_key_status": "name_proxy",
-      "event_key": "wait_time_snapshot:f7523c318038:20261130T215540Z",
+      "event_key": "wait_time_snapshot:f7523c318038:20261202T063047Z",
       "queue_target_key": "queue_target:17:ride:mater-s-jingle-jamboree",
       "required_field_proxy": {
         "facility_id": true,
@@ -1389,22 +1387,23 @@
       "collection_tier": "C1_rss",
       "producer_role": "",
       "event_model": "wait_time_snapshot",
-      "title": "Infinity Falls® - Closed (SeaWorld Orlando)",
+      "title": "Infinity Falls® - No wait (SeaWorld Orlando)",
       "url": "https://queue-times.com/en-US/parks/21/queue_times",
       "source_url": "https://queue-times.com/en-US/parks/21/queue_times",
-      "event_at": "2026-11-30T21:55:40+00:00",
+      "event_at": "2026-12-02T06:30:37+00:00",
       "matched_entities": {
         "WaitTime": [
           "wait time",
           "wait",
           "queue",
+          "no wait",
           "current wait"
         ],
         "Attraction": [
           "attraction"
         ],
         "Status": [
-          "closed",
+          "open",
           "status"
         ],
         "Location": [
@@ -1432,7 +1431,7 @@
       "service_id": "",
       "timezone": "",
       "wait_minutes": 0,
-      "availability_status": "Closed",
+      "availability_status": "Open",
       "ticket_type": "",
       "price": null,
       "currency": "",
@@ -1440,78 +1439,8 @@
       "metric_value": null,
       "canonical_key": "queue_target:21:ride:infinity-falls",
       "canonical_key_status": "name_proxy",
-      "event_key": "wait_time_snapshot:05cbd1cced0e:20261130T215540Z",
+      "event_key": "wait_time_snapshot:05cbd1cced0e:20261202T063037Z",
       "queue_target_key": "queue_target:21:ride:infinity-falls",
-      "required_field_proxy": {
-        "facility_id": true,
-        "attraction_id": true,
-        "wait_minutes": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "Six Flags Magic Mountain",
-      "source_type": "api",
-      "trust_tier": "T3_professional",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "event_model": "wait_time_snapshot",
-      "title": "City Under Siege - Closed (Six Flags Magic Mountain)",
-      "url": "https://queue-times.com/en-US/parks/32/queue_times",
-      "source_url": "https://queue-times.com/en-US/parks/32/queue_times",
-      "event_at": "2026-11-30T21:55:40+00:00",
-      "matched_entities": {
-        "WaitTime": [
-          "wait time",
-          "wait",
-          "queue",
-          "current wait"
-        ],
-        "Attraction": [
-          "attraction"
-        ],
-        "Status": [
-          "closed",
-          "status"
-        ],
-        "Location": [
-          "six flags"
-        ],
-        "RealTimeData": [
-          "real-time",
-          "current",
-          "last updated",
-          "minutes",
-          "queue data",
-          "queue-times"
-        ],
-        "QueueGeneral": [
-          "queue",
-          "wait",
-          "attraction",
-          "under",
-          "time"
-        ]
-      },
-      "facility_id": "32",
-      "facility_name": "Six Flags Magic Mountain",
-      "attraction_id": "",
-      "attraction_name": "City Under Siege",
-      "service_id": "",
-      "timezone": "",
-      "wait_minutes": 0,
-      "availability_status": "Closed",
-      "ticket_type": "",
-      "price": null,
-      "currency": "",
-      "weather_metric": "",
-      "metric_value": null,
-      "canonical_key": "queue_target:32:ride:city-under-siege",
-      "canonical_key_status": "name_proxy",
-      "event_key": "wait_time_snapshot:66c29a98a08e:20261130T215540Z",
-      "queue_target_key": "queue_target:32:ride:city-under-siege",
       "required_field_proxy": {
         "facility_id": true,
         "attraction_id": true,
@@ -1528,23 +1457,22 @@
       "collection_tier": "C1_rss",
       "producer_role": "",
       "event_model": "wait_time_snapshot",
-      "title": "Disneyland Monorail - 15 minutes wait (Disneyland)",
+      "title": "Disneyland Monorail - Closed (Disneyland)",
       "url": "https://queue-times.com/en-US/parks/16/queue_times",
       "source_url": "https://queue-times.com/en-US/parks/16/queue_times",
-      "event_at": "2026-11-30T21:55:38+00:00",
+      "event_at": "2026-12-02T06:30:36+00:00",
       "matched_entities": {
         "WaitTime": [
           "wait time",
           "wait",
           "queue",
-          "minutes wait",
           "current wait"
         ],
         "Attraction": [
           "attraction"
         ],
         "Status": [
-          "open",
+          "closed",
           "status"
         ],
         "Location": [
@@ -1571,8 +1499,8 @@
       "attraction_name": "Disneyland Monorail",
       "service_id": "",
       "timezone": "",
-      "wait_minutes": 15,
-      "availability_status": "Open",
+      "wait_minutes": 0,
+      "availability_status": "Closed",
       "ticket_type": "",
       "price": null,
       "currency": "",
@@ -1580,80 +1508,8 @@
       "metric_value": null,
       "canonical_key": "queue_target:16:ride:disneyland-monorail",
       "canonical_key_status": "name_proxy",
-      "event_key": "wait_time_snapshot:f231eede0650:20261130T215538Z",
+      "event_key": "wait_time_snapshot:f231eede0650:20261202T063036Z",
       "queue_target_key": "queue_target:16:ride:disneyland-monorail",
-      "required_field_proxy": {
-        "facility_id": true,
-        "attraction_id": true,
-        "wait_minutes": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "Disney Magic Kingdom",
-      "source_type": "api",
-      "trust_tier": "T3_professional",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "event_model": "wait_time_snapshot",
-      "title": "Jingle Cruise - 60 minutes wait (Disney Magic Kingdom)",
-      "url": "https://queue-times.com/en-US/parks/6/queue_times",
-      "source_url": "https://queue-times.com/en-US/parks/6/queue_times",
-      "event_at": "2026-11-30T21:55:27+00:00",
-      "matched_entities": {
-        "WaitTime": [
-          "wait time",
-          "wait",
-          "queue",
-          "minutes wait",
-          "current wait"
-        ],
-        "Attraction": [
-          "attraction"
-        ],
-        "Status": [
-          "open",
-          "status"
-        ],
-        "Location": [
-          "disney",
-          "magic kingdom"
-        ],
-        "RealTimeData": [
-          "real-time",
-          "current",
-          "last updated",
-          "minutes",
-          "queue data",
-          "queue-times"
-        ],
-        "QueueGeneral": [
-          "queue",
-          "wait",
-          "attraction",
-          "disney",
-          "time"
-        ]
-      },
-      "facility_id": "6",
-      "facility_name": "Disney Magic Kingdom",
-      "attraction_id": "",
-      "attraction_name": "Jingle Cruise",
-      "service_id": "",
-      "timezone": "",
-      "wait_minutes": 60,
-      "availability_status": "Open",
-      "ticket_type": "",
-      "price": null,
-      "currency": "",
-      "weather_metric": "",
-      "metric_value": null,
-      "canonical_key": "queue_target:6:ride:jingle-cruise",
-      "canonical_key_status": "name_proxy",
-      "event_key": "wait_time_snapshot:0e27bc3bd1d5:20261130T215527Z",
-      "queue_target_key": "queue_target:6:ride:jingle-cruise",
       "required_field_proxy": {
         "facility_id": true,
         "attraction_id": true,
@@ -1673,7 +1529,7 @@
       "title": "Wilderness Explorers - Closed (Animal Kingdom)",
       "url": "https://queue-times.com/en-US/parks/8/queue_times",
       "source_url": "https://queue-times.com/en-US/parks/8/queue_times",
-      "event_at": "2026-11-30T21:55:27+00:00",
+      "event_at": "2026-12-02T06:30:35+00:00",
       "matched_entities": {
         "WaitTime": [
           "wait time",
@@ -1722,7 +1578,7 @@
       "metric_value": null,
       "canonical_key": "queue_target:8:ride:wilderness-explorers",
       "canonical_key_status": "name_proxy",
-      "event_key": "wait_time_snapshot:e4d7b18f2425:20261130T215527Z",
+      "event_key": "wait_time_snapshot:e4d7b18f2425:20261202T063035Z",
       "queue_target_key": "queue_target:8:ride:wilderness-explorers",
       "required_field_proxy": {
         "facility_id": true,
@@ -1740,23 +1596,22 @@
       "collection_tier": "C1_rss",
       "producer_role": "",
       "event_model": "wait_time_snapshot",
-      "title": "Once Upon a Studio Theater - No wait (Disney Hollywood Studios)",
+      "title": "Once Upon a Studio Theater - Closed (Disney Hollywood Studios)",
       "url": "https://queue-times.com/en-US/parks/7/queue_times",
       "source_url": "https://queue-times.com/en-US/parks/7/queue_times",
-      "event_at": "2026-11-30T21:55:27+00:00",
+      "event_at": "2026-12-02T06:30:35+00:00",
       "matched_entities": {
         "WaitTime": [
           "wait time",
           "wait",
           "queue",
-          "no wait",
           "current wait"
         ],
         "Attraction": [
           "attraction"
         ],
         "Status": [
-          "open",
+          "closed",
           "status"
         ],
         "Location": [
@@ -1787,7 +1642,7 @@
       "service_id": "",
       "timezone": "",
       "wait_minutes": 0,
-      "availability_status": "Open",
+      "availability_status": "Closed",
       "ticket_type": "",
       "price": null,
       "currency": "",
@@ -1795,8 +1650,78 @@
       "metric_value": null,
       "canonical_key": "queue_target:7:ride:once-upon-a-studio-theater",
       "canonical_key_status": "name_proxy",
-      "event_key": "wait_time_snapshot:6b8c25ded2b9:20261130T215527Z",
+      "event_key": "wait_time_snapshot:6b8c25ded2b9:20261202T063035Z",
       "queue_target_key": "queue_target:7:ride:once-upon-a-studio-theater",
+      "required_field_proxy": {
+        "facility_id": true,
+        "attraction_id": true,
+        "wait_minutes": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "Six Flags Magic Mountain",
+      "source_type": "api",
+      "trust_tier": "T3_professional",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "event_model": "wait_time_snapshot",
+      "title": "City Under Siege - Closed (Six Flags Magic Mountain)",
+      "url": "https://queue-times.com/en-US/parks/32/queue_times",
+      "source_url": "https://queue-times.com/en-US/parks/32/queue_times",
+      "event_at": "2026-12-02T06:30:25+00:00",
+      "matched_entities": {
+        "WaitTime": [
+          "wait time",
+          "wait",
+          "queue",
+          "current wait"
+        ],
+        "Attraction": [
+          "attraction"
+        ],
+        "Status": [
+          "closed",
+          "status"
+        ],
+        "Location": [
+          "six flags"
+        ],
+        "RealTimeData": [
+          "real-time",
+          "current",
+          "last updated",
+          "minutes",
+          "queue data",
+          "queue-times"
+        ],
+        "QueueGeneral": [
+          "queue",
+          "wait",
+          "attraction",
+          "under",
+          "time"
+        ]
+      },
+      "facility_id": "32",
+      "facility_name": "Six Flags Magic Mountain",
+      "attraction_id": "",
+      "attraction_name": "City Under Siege",
+      "service_id": "",
+      "timezone": "",
+      "wait_minutes": 0,
+      "availability_status": "Closed",
+      "ticket_type": "",
+      "price": null,
+      "currency": "",
+      "weather_metric": "",
+      "metric_value": null,
+      "canonical_key": "queue_target:32:ride:city-under-siege",
+      "canonical_key_status": "name_proxy",
+      "event_key": "wait_time_snapshot:66c29a98a08e:20261202T063025Z",
+      "queue_target_key": "queue_target:32:ride:city-under-siege",
       "required_field_proxy": {
         "facility_id": true,
         "attraction_id": true,
@@ -1813,23 +1738,22 @@
       "collection_tier": "C1_rss",
       "producer_role": "",
       "event_model": "wait_time_snapshot",
-      "title": "Living with the Land – Glimmering Greenhouses - 20 minutes wait (Epcot)",
+      "title": "Living with the Land – Glimmering Greenhouses - Closed (Epcot)",
       "url": "https://queue-times.com/en-US/parks/5/queue_times",
       "source_url": "https://queue-times.com/en-US/parks/5/queue_times",
-      "event_at": "2026-11-30T21:55:14+00:00",
+      "event_at": "2026-12-02T06:30:22+00:00",
       "matched_entities": {
         "WaitTime": [
           "wait time",
           "wait",
           "queue",
-          "minutes wait",
           "current wait"
         ],
         "Attraction": [
           "attraction"
         ],
         "Status": [
-          "open",
+          "closed",
           "status"
         ],
         "Location": [
@@ -1857,8 +1781,8 @@
       "attraction_name": "Living with the Land – Glimmering Greenhouses",
       "service_id": "",
       "timezone": "",
-      "wait_minutes": 20,
-      "availability_status": "Open",
+      "wait_minutes": 0,
+      "availability_status": "Closed",
       "ticket_type": "",
       "price": null,
       "currency": "",
@@ -1866,8 +1790,79 @@
       "metric_value": null,
       "canonical_key": "queue_target:5:ride:living-with-the-land-glimmering-greenhouses",
       "canonical_key_status": "name_proxy",
-      "event_key": "wait_time_snapshot:3440bf1ac770:20261130T215514Z",
+      "event_key": "wait_time_snapshot:3440bf1ac770:20261202T063022Z",
       "queue_target_key": "queue_target:5:ride:living-with-the-land-glimmering-greenhouses",
+      "required_field_proxy": {
+        "facility_id": true,
+        "attraction_id": true,
+        "wait_minutes": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "Disney Magic Kingdom",
+      "source_type": "api",
+      "trust_tier": "T3_professional",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "event_model": "wait_time_snapshot",
+      "title": "Jingle Cruise - Closed (Disney Magic Kingdom)",
+      "url": "https://queue-times.com/en-US/parks/6/queue_times",
+      "source_url": "https://queue-times.com/en-US/parks/6/queue_times",
+      "event_at": "2026-12-02T06:30:22+00:00",
+      "matched_entities": {
+        "WaitTime": [
+          "wait time",
+          "wait",
+          "queue",
+          "current wait"
+        ],
+        "Attraction": [
+          "attraction"
+        ],
+        "Status": [
+          "closed",
+          "status"
+        ],
+        "Location": [
+          "disney",
+          "magic kingdom"
+        ],
+        "RealTimeData": [
+          "real-time",
+          "current",
+          "last updated",
+          "minutes",
+          "queue data",
+          "queue-times"
+        ],
+        "QueueGeneral": [
+          "queue",
+          "wait",
+          "attraction",
+          "disney",
+          "time"
+        ]
+      },
+      "facility_id": "6",
+      "facility_name": "Disney Magic Kingdom",
+      "attraction_id": "",
+      "attraction_name": "Jingle Cruise",
+      "service_id": "",
+      "timezone": "",
+      "wait_minutes": 0,
+      "availability_status": "Closed",
+      "ticket_type": "",
+      "price": null,
+      "currency": "",
+      "weather_metric": "",
+      "metric_value": null,
+      "canonical_key": "queue_target:6:ride:jingle-cruise",
+      "canonical_key_status": "name_proxy",
+      "event_key": "wait_time_snapshot:0e27bc3bd1d5:20261202T063022Z",
+      "queue_target_key": "queue_target:6:ride:jingle-cruise",
       "required_field_proxy": {
         "facility_id": true,
         "attraction_id": true,
@@ -1884,23 +1879,22 @@
       "collection_tier": "C1_rss",
       "producer_role": "",
       "event_model": "wait_time_snapshot",
-      "title": "Studio Tour - 5 minutes wait (Universal Studios Hollywood)",
+      "title": "Studio Tour - Closed (Universal Studios Hollywood)",
       "url": "https://queue-times.com/en-US/parks/66/queue_times",
       "source_url": "https://queue-times.com/en-US/parks/66/queue_times",
-      "event_at": "2026-11-30T21:51:43+00:00",
+      "event_at": "2026-12-02T06:26:30+00:00",
       "matched_entities": {
         "WaitTime": [
           "wait time",
           "wait",
           "queue",
-          "minutes wait",
           "current wait"
         ],
         "Attraction": [
           "attraction"
         ],
         "Status": [
-          "open",
+          "closed",
           "status"
         ],
         "Location": [
@@ -1928,8 +1922,8 @@
       "attraction_name": "Studio Tour",
       "service_id": "",
       "timezone": "",
-      "wait_minutes": 5,
-      "availability_status": "Open",
+      "wait_minutes": 0,
+      "availability_status": "Closed",
       "ticket_type": "",
       "price": null,
       "currency": "",
@@ -1937,7 +1931,7 @@
       "metric_value": null,
       "canonical_key": "queue_target:66:ride:studio-tour",
       "canonical_key_status": "name_proxy",
-      "event_key": "wait_time_snapshot:5a070470acf7:20261130T215143Z",
+      "event_key": "wait_time_snapshot:5a070470acf7:20261202T062630Z",
       "queue_target_key": "queue_target:66:ride:studio-tour",
       "required_field_proxy": {
         "facility_id": true,
@@ -1958,7 +1952,7 @@
       "title": "The Amazing Adventures of Spider-Man® Single Rider - No wait (Islands of Adventure)",
       "url": "https://queue-times.com/en-US/parks/64/queue_times",
       "source_url": "https://queue-times.com/en-US/parks/64/queue_times",
-      "event_at": "2026-11-30T01:11:13+00:00",
+      "event_at": "2026-12-02T06:26:16+00:00",
       "matched_entities": {
         "WaitTime": [
           "wait time",
@@ -2008,7 +2002,7 @@
       "metric_value": null,
       "canonical_key": "queue_target:64:ride:the-amazing-adventures-of-spider-man-single-rider",
       "canonical_key_status": "name_proxy",
-      "event_key": "wait_time_snapshot:e8e1f32d2695:20261130T011113Z",
+      "event_key": "wait_time_snapshot:e8e1f32d2695:20261202T062616Z",
       "queue_target_key": "queue_target:64:ride:the-amazing-adventures-of-spider-man-single-rider",
       "required_field_proxy": {
         "facility_id": true,
@@ -2020,21 +2014,6 @@
     }
   ],
   "daily_review_items": [
-    {
-      "reason": "high_wait_review",
-      "event_model": "wait_time_snapshot",
-      "source": "Disney Magic Kingdom",
-      "title": "Jingle Cruise - 60 minutes wait (Disney Magic Kingdom)",
-      "canonical_key": "queue_target:6:ride:jingle-cruise",
-      "wait_minutes": 60
-    },
-    {
-      "reason": "source_stale",
-      "source": "Islands of Adventure",
-      "event_model": "wait_time_snapshot",
-      "age_days": 0.87,
-      "latest_title": "The Amazing Adventures of Spider-Man® Single Rider - No wait (Islands of Adventure)"
-    },
     {
       "reason": "missing_event_model",
       "event_model": "reservation_slot"
